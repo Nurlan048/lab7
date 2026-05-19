@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+</head>
+<body>
+    <h1 id="saygac">0</h1>
+    <button id="artir">Artır</button>
+    <button id="azalt">Azalt</button>
+    <script>
+        const saygac = document.getElementById('saygac');
+        const artir = document.getElementById('artir');
+        const azalt = document.getElementById('azalt');
+        let say = 0;
+        artir.addEventListener('click', function() {
+            say++;
+            saygac.textContent = say;
+        });
+        azalt.addEventListener('click', function() {
+            say--;
+            saygac.textContent = say;
+        });
+    </script>
+</body>
+</html>

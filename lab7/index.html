@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="az">
+<head>
+    <meta charset="UTF-8">
+    <title></title>
+</head>
+<body>
+    <input type="text" id="salam">
+    <button id="sagol">Göstər</button> 
+    <p id="netice"></p>
+    <script>
+        const salam = document.getElementById('salam');
+        const sagol = document.getElementById('sagol');
+        const netice = document.getElementById('netice');
+
+        sagol.addEventListener('click', function() {
+            netice.textContent = salam.value;
+        });
+    </script>
+</body>
+</html>
